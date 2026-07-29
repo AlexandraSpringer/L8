@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="input">
+    <label for="name_of_a_relative">
+      Relative name: <input type="text" id="name_of_a_relative">
+    </label> <br>
+    <label for="describing_word">
+       Describing word: <input type="text" id="describing_word">
+    </label><br>
+    <label for="name_from_the_first_blank">
+      Name from the first blank:  <input type="text" id="name_from_the_first_blank">
+    </label><br>
+    <label for="something_you_would_find_in_the_woods">
+ Something you would find in the woods:   <input type="text" id="something_you_would_find_in_the_woods">
+</label><br>
+    <label for="thing_or_animal">
+     Thing or animal:   <input type="text" id="thing_or_animal">
+    </label><br>
+    <label for="thing">
+     Thing or animal:   <input type="text" id="thing">
+    </label><br>
+    <label for="namepls">
+     Name from first blank:   <input type="text" id="namepls">
+    </label><br>
+    <label for="or">
+      Thing or animal:  <input type="text" id="or">
+    </label><br>
+    <label for="action_word">
+     Action word:   <input type="text" id="action_word">
+    </label><br>
+    <label for="action">
+      Action word:  <input type="text" id="action">
+    </label><br>
+    <label for="descwrd">
+      Describing word:  <input type="text" id="descwrd">
+    </label><br>
+    <label for="place">
+      Place:  <input type="text" id="place">
+    </label><br>
+    <label for="item">
+     Thing:   <input type="text" id="item">
+    </label><br>
+    <label for="actwrd">
+      Action word:  <input type="text" id="actwrd">
+    </label><br>
+    <label for="relationship_to_someone">
+       Relationship to someone: <input type="text" id="relationship_to_someone">
+    </label><br>
+<button id="Submit" onclick="writestory()">Write story</button>
+    </div>
+    <div id="story">
+        <p>
+        There once was a fox. His name was <span id="rellynm"></span>.<br> This <span id="dessy"></span> creature 
+        was full of curiosity.<br> <span id="abvname"></span> liked to go hunting for <span id="animl"></span> in the woods
+        .<br> His favourite <span id="thin"></span> was a(n) <span id="brb"></span>. <span id="he"></span>
+         picked up the <span id="creature"></span> and <span id="ate"></span> from it before <span id="leaving"></span> 
+        back to the <span id="lvely"> </span> <span id="den"></span> with the <span id="pooranml"></span> he <span id="klld"></span> for his <span id="ma"></span>.
+        </p>
+    </div>
+
+    <script>
+function writestory(){
+let Relative_name_input = document.getElementById("name_of_a_relative").value;
+let rellynm_span = document.getElementById("rellynm").innerHTML = Relative_name_input;
+
+let describing_word_input = document.getElementById("describing_word").value;
+let dessy_span = document.getElementById("dessy").innerHTML = describing_word_input;
+
+let name_from_the_first_blank_input = document.getElementById("name_from_the_first_blank").value;
+let abvname_span = document.getElementById("abvname").innerHTML = name_from_the_first_blank_input;
+
+let something_you_would_find_in_the_woods_input = document.getElementById("something_you_would_find_in_the_woods").value;
+let animl_span = document.getElementById("animl").innerHTML = something_you_would_find_in_the_woods_input;
+
+let thing_or_animal_input = document.getElementById("thing_or_animal").value;
+let thin_span = document.getElementById("thin").innerHTML = thing_or_animal_input;
+
+let thing_input = document.getElementById("thing").value;
+let brb_span = document.getElementById("brb").innerHTML = thing_input;
+
+let namepls_input = document.getElementById("namepls").value;
+let he_span = document.getElementById("he").innerHTML = namepls_input;
+
+let or_input = document.getElementById("or").value;
+let creature_span = document.getElementById("creature").innerHTML = or_input;
+
+let action_word_input = document.getElementById("action_word").value;
+let ate_span = document.getElementById("ate").innerHTML = action_word_input;
+
+let action_input = document.getElementById("action").value;
+let leaving_span = document.getElementById("leaving").innerHTML = action_input;
+
+let descwrd_input = document.getElementById("descwrd").value;
+let lvely_span = document.getElementById("lvely").innerHTML = descwrd_input;
+
+let place_input = document.getElementById("place").value;
+let den_span = document.getElementById("den").innerHTML = place_input;
+
+let item_input = document.getElementById("item").value;
+let pooranml_span = document.getElementById("pooranml").innerHTML = item_input;
+
+let actwrd_input = document.getElementById("actwrd").value;
+let klld_span = document.getElementById("klld").innerHTML = actwrd_input;
+
+let relationship_to_someone_input = document.getElementById("relationship_to_someone").value;
+let ma_span  = document.getElementById("ma").innerHTML = relationship_to_someone_input;
+
+ }
+
+    </script>
+</body>
+</html>
